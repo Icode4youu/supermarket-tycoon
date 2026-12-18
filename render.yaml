@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: bussinesssimulator-web
+    name: supermarket-tycoon-web
     runtime: node
     plan: free
     buildCommand: npm ci --include=dev && npm run build
@@ -10,11 +10,3 @@ services:
         sync: false
       - key: VITE_SUPABASE_ANON_KEY
         sync: false
-
-databases:
-  - name: businesssimulator-db
-    plan: free
-    postgresMajorVersion: "16"
-    databaseName: app_db
-    user: app_user
-    ipAllowList: []
