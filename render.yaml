@@ -10,3 +10,11 @@ services:
         sync: false
       - key: VITE_SUPABASE_ANON_KEY
         sync: false
+
+databases:
+  - name: businesssimulator-db
+    plan: free
+    postgresMajorVersion: "16"
+    databaseName: app_db
+    user: app_user
+    ipAllowList: []
