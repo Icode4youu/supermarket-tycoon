@@ -10,7 +10,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "vite preview --host 0.0.0.0 --port ${PORT:-10000}"
+    "start": "vite preview --host 0.0.0.0 --port ${PORT:-10000}",
+    "db:migrate:runtime": "node -e \"console.log('static app, nothing to migrate')\""
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
